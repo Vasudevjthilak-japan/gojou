@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Otaku Vault | Anime Merch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Orbitron:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-loading">
+    <div class="loading-bar" aria-hidden="true"></div>
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-mark">OV</span>
+        <div>
+          <p class="brand-title">Otaku Vault</p>
+          <p class="brand-subtitle">Limited Anime Drops</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#featured">Featured</a>
+        <a href="#categories">Categories</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+      <button class="cart-btn">Cart (0)</button>
+    </header>
+
+    <main id="page-content">
+      <section class="hero zoom-section">
+        <div class="hero-copy">
+          <p class="badge">✨ New Season Collection</p>
+          <h1 class="sword-cut-title">Level Up Your Shelf With Iconic Anime Merch</h1>
+          <p>
+            From collectible figures to oversized hoodies and manga art posters,
+            discover hand-picked merch drops inspired by fan-favorite worlds.
+          </p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn primary">Shop Best Sellers</a>
+            <a href="#newsletter" class="btn ghost">Get Drop Alerts</a>
+          </div>
+          <ul class="stats">
+            <li><strong>48h</strong><span>Limited drops</span></li>
+            <li><strong>120K+</strong><span>Happy otakus</span></li>
+            <li><strong>4.9★</strong><span>Average rating</span></li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <p>Top Pick</p>
+          <h2>Dragon Flame Figure</h2>
+          <p>1/7 scale • hand-painted • collector edition</p>
+          <img
+            class="top-pick-image"
+            src="https://i.postimg.cc/hG8cLTsr/image.png"
+            alt="Top pick anime figure"
+          />
+          <div class="price-row">
+            <span class="price">$129</span>
+            <button class="btn primary add-btn" data-name="Dragon Flame Figure">
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="section zoom-section">
+        <div class="section-head">
+          <h2>Featured Merch</h2>
+          <p>Trending picks this week</p>
+        </div>
+        <div class="grid products">
+          <article class="card product">
+            <h3>Spirit Slayer Hoodie</h3>
+            <img
+              class="product-image"
+              src="https://i.postimg.cc/PxpG6DzW/image.png"
+              alt="Spirit Slayer Hoodie product"
+            />
+            <p>Heavyweight fleece, embroidery front + sleeve runes.</p>
+            <div class="meta">
+              <span>$72</span>
+              <button class="add-btn" data-name="Spirit Slayer Hoodie">Add</button>
+            </div>
+          </article>
+          <article class="card product">
+            <h3>Cyber Ninja Katana Lamp</h3>
+            <img
+              class="product-image"
+              src="https://i.postimg.cc/tTVfdjp6/image.png"
+              alt="Cyber Ninja Katana Lamp product"
+            />
+            <p>RGB desk lamp with remote, perfect for stream setups.</p>
+            <div class="meta">
+              <span>$59</span>
+              <button class="add-btn" data-name="Cyber Ninja Katana Lamp">Add</button>
+            </div>
+          </article>
+          <article class="card product">
+            <h3>Moon Academy Tote</h3>
+            <p>Canvas tote with celestial print and hidden manga pocket.</p>
+            <div class="meta">
+              <span>$32</span>
+              <button class="add-btn" data-name="Moon Academy Tote">Add</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="categories" class="section zoom-section">
+        <div class="section-head">
+          <h2>Shop by Category</h2>
+        </div>
+        <div class="grid categories">
+          <div class="card">Figures</div>
+          <div class="card">Streetwear</div>
+          <div class="card">Posters</div>
+          <div class="card">Desk Gear</div>
+        </div>
+      </section>
+
+      <section id="reviews" class="section reviews zoom-section">
+        <div class="section-head">
+          <h2>What Fans Say</h2>
+        </div>
+        <div class="grid reviews-grid">
+          <blockquote class="card">
+            “The quality is insane. My figure arrived in premium packaging.”
+            <cite>— Kei, Tokyo</cite>
+          </blockquote>
+          <blockquote class="card">
+            “Every drop feels curated for real fans, not generic merch.”
+            <cite>— Luna, Manila</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="newsletter" class="section newsletter zoom-section">
+        <h2>Don’t Miss the Next Drop</h2>
+        <p>Join the vault and get early access to exclusive anime merch.</p>
+        <form class="newsletter-form">
+          <input type="email" name="email" placeholder="you@animefan.com" required />
+          <button type="submit" class="btn primary">Join Waitlist</button>
+        </form>
+        <p class="form-msg" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
